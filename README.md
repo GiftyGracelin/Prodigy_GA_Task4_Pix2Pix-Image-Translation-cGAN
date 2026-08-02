@@ -150,7 +150,7 @@ https://www.geeksforgeeks.org/deep-learning/conditional-generative-adversarial-n
 
 ## 👩‍💻 Author
 
-**Gifty Gracelin**
+**Gifty Gracelin I**
 
 Generative AI Intern – Prodigy InfoTech
 
